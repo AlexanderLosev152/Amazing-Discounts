@@ -1,0 +1,53 @@
+@import '../../scss/vars';
+.wrapper {
+	position: relative;
+	background: $txt-white;
+	border: 1px solid $grey-divider;
+	border-radius: $border-radius;
+}
+
+.img {
+	width: 100%;
+	object-fit: cover;
+	border-radius: $border-radius;
+}
+
+.box {
+	padding: 1rem;
+}
+
+.title {
+	font-weight: 500;
+	font-size: 1.25rem;
+	line-height: 130%;
+	margin-bottom: 1rem;
+	color: $black;
+}
+
+.price {
+	display: flex;
+	align-items: flex-end;
+	gap: 1rem;
+	span:nth-child(1) {
+		font-weight: 600;
+		font-size: 2.5rem;
+		line-height: 110%;
+		color: $black;
+	}
+	span:nth-child(2) {
+		font-weight: 500;
+		font-size: 1.25rem;
+		line-height: 130%;
+		text-decoration: line-through;
+		color: $grey;
+	}
+}
+
+.discount {
+	position: absolute;
+	top: 1rem;
+	left: 1rem;
+	border-radius: calc($border-radius / 2);
+	padding: 0.25rem 0.5rem;
+	background: $green;
+}

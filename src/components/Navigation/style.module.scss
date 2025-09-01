@@ -1,0 +1,22 @@
+@import '../../scss/vars';
+.btn {
+	font-weight: 500;
+	font-size: 16px;
+	line-height: 126%;
+	text-align: center;
+	color: $grey;
+	border: 1px solid $grey-divider;
+	border-radius: 6px;
+	padding: 8px 16px;
+	position: relative;
+	&::before {
+		content: '';
+		position: absolute;
+		top: 50%;
+		left: -739px;
+		width: 739px;
+		height: 2px;
+		background: $grey-divider;
+		color: $grey-divider;
+	}
+}

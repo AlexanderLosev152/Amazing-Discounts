@@ -1,0 +1,5 @@
+@import '../../scss/mixins';
+.items {
+	@include grid(20rem, 1rem);
+	gap: 2rem;
+}

@@ -1,0 +1,12 @@
+@import '../../scss/vars';
+.btn {
+	font-weight: 600;
+	font-size: 1.25rem;
+	line-height: 130%;
+	text-align: center;
+	color: $txt-white;
+
+	border-radius: 6px;
+	padding: 1rem 3.5rem;
+}
+

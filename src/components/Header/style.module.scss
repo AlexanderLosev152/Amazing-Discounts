@@ -1,0 +1,15 @@
+//@import '../../scss/vars';
+
+.wrapper {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-block: 1.875rem;
+}
+
+.title {
+	font-weight: 700;
+	font-size: 96px;
+	line-height: 110%;
+	//color: $txt-white;
+}

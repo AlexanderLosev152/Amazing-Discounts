@@ -1,0 +1,12 @@
+@import '../../scss/vars';
+.wrapper {
+	font-weight: 500;
+	font-size: 16px;
+	line-height: 126%;
+	text-align: center;
+	color: $txt-white;
+	background: $green;
+
+	border-radius: 6px;
+	padding: 6px 1rem;
+}

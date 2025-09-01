@@ -1,0 +1,25 @@
+@import '../../scss/vars';
+.form {
+	display: grid;
+	gap: 1rem;
+	max-width: 516px;
+	margin-left: auto;
+	button {
+		margin-top: 2rem;
+		color: #000;
+		background: #fff;
+	}
+	input {
+		border: 1px solid $white;
+		border-radius: 6px;
+		padding: 16px 32px;
+		color: #fff;
+		background: transparent;
+		&::placeholder {
+			font-weight: 500;
+			font-size: 20px;
+			line-height: 130%;
+			color: $txt-white;
+		}
+	}
+}
