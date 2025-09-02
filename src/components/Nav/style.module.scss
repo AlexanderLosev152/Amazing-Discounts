@@ -1,0 +1,12 @@
+@import '../../scss/_vars.scss';
+.nav {
+	display: flex;
+	gap: 2rem;
+	a {
+		font-weight: 500;
+		font-size: 1.25rem;
+		line-height: 130%;
+		color: $black;
+		padding-block: 1rem;
+	}
+}

@@ -7,8 +7,8 @@ import { categories } from '../../data/categories.js';
 
 import styles from './style.module.scss';
 
-const Categories = () => {
-	const cards = categories.slice(0, 4);
+const Categories = ({ count = 4 }) => {
+	const cards = categories.slice(0, count);
 	return (
 		<section className={styles.categories}>
 			<div className="container">
